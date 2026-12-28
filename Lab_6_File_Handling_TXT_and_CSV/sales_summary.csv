@@ -1,0 +1,15 @@
+Type,Name,Total_Sales,Total_Quantity,Num_Transactions,Avg_Sale_Amount
+Product,Charger,159.92,8,1,159.92
+Product,Headphones,539.94,6,1,539.94
+Product,Keyboard,225.00,3,1,225.00
+Product,Laptop,1999.98,2,1,1999.98
+Product,Monitor,299.99,1,1,299.99
+Product,Mouse,127.50,5,1,127.50
+Product,Smartphone,1399.98,2,1,1399.98
+Product,Speaker,449.97,3,1,449.97
+Product,Tablet,1599.96,4,1,1599.96
+Product,Webcam,159.98,2,1,159.98
+Representative,Emily Brown,699.92,8,2,349.96
+Representative,John Smith,3624.96,7,3,1208.32
+Representative,Mike Davis,459.91,9,2,229.95
+Representative,Sarah Johnson,2177.43,12,3,725.81
